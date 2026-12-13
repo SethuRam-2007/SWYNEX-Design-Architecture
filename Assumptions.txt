@@ -1,0 +1,13 @@
+Assumptions
+
+1. All data is fictional practice data.
+2. Requests represent incoming workload.
+3. Storage is measured in GB.
+4. Unit cost must be positive.
+5. Missing values are not automatically replaced.
+
+Limitations
+
+1. No real cloud resources were used.
+2. No production environment was accessed.
+3. Only synthetic validation inputs were used for testing.

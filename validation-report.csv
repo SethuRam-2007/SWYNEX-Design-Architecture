@@ -1,0 +1,4 @@
+test_id	test_case	expected	observed	pass_fail	evidence
+T01	Normal input	Valid record accepted and processed successfully	Record processed successfully	Pass	Picture
+T02	Missing or empty input	Validation error for missing storage_gb	Validation error displayed	Pass	Picture
+T03	Constraint violation	Validation error for negative unit_cost	Validation error displayed	Pass	Picture
